@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varsha Shaji</title>
+  <link rel="icon" href="/portfolio/varsha.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div class="site-header" style="display:flex;align-items:center;gap:10px;padding:12px 24px;background:#4b3b4e;">
+    <img src="varsha.jpg" alt="Varsha Shaji" style="width:32px;height:32px;border-radius:50%;object-fit:cover;vertical-align:middle;" />
+    <span style="font-size:1.2em;color:#fff;font-weight:500;">Varsha Shaji Portfolio</span>
+  </div>
+  <div class="dashboard-layout">
+    <aside class="sidebar sidebar-open">
+      <div class="sidebar-profile">
+        <div class="sidebar-img-glow">
+          <img src="varsha.jpg" alt="Varsha" class="sidebar-img" />
+        </div>
+        <div class="sidebar-name">Varsha Shaji</div>
+        <div class="sidebar-actions">
+          
+          <a href="https://github.com/varsha-shaji" class="social-link touch-anim" title="GitHub" aria-label="GitHub" >
+            <svg width="23" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.12 2.51.35 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/varsha--shaji" class="social-link touch-anim" title="LinkedIn" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="23" height="24"stroke-width="2" stroke="currentColor" fill="none">
+              <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 24h5V7H0v17zm7.5 0h5V14c0-3.03 3.5-2.79 3.5 0v10h5V13.5c0-5.53-6-5.34-7.5-2.61V13h-1V7H7.5v17z"/>
+            </svg>
+          </a>
+          
+          <a href="https://mail.google.com/mail/?view=cm&to=varshamariyashaji2002@gmail.com" target="_blank" rel="noopener" class="social-link touch-anim" title="Email" aria-label="Email">
+            <svg width="23" height="22"  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          </a>
+          <a href="Varsha Shaji_MCA INT_Amal Jyothi College.pdf" target="_blank" download class="sidebar-cv-btn touch-anim"><span style="vertical-align:middle;">&#8681;</span>  Resume</a>
+        
+        </div>
+      </div>
+      <ul class="sidebar-links">
+        <li>
+          <a href="#welcome" class="sidebar-link" data-section="welcome" style="animation-delay:0.2s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L11 4l8 6.5V19a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10.5z"/><path d="M9 21V12h6v9"/></svg></span>
+            <span>Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="sidebar-link" data-section="about" style="animation-delay:0.30000000000000004s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="7" r="4"/><path d="M5.5 19a6.5 6.5 0 0 1 13 0"/></svg></span>
+            <span>About</span>
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="sidebar-link" data-section="skills" style="animation-delay:0.6s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <span>Skills</span>
+          </a>
+        </li>
+        <li>
+          <a href="#education" class="sidebar-link" data-section="education" style="animation-delay:0.4s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12l-11 6-11-6 11-6 11 6z"/><path d="M4.5 12.5v5a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-5"/></svg></span>
+            <span>Education</span>
+          </a>
+        </li>
+        <li>
+          <a href="#experience" class="sidebar-link" data-section="experience" style="animation-delay:0.5s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3v4M8 3v4"/></svg></span>
+            <span>Experience</span>
+          </a>
+        </li>
+        
+        <li>
+          <a href="#projects" class="sidebar-link" data-section="projects" style="animation-delay:0.7s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></svg></span>
+            <span>Projects</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="sidebar-link" data-section="contact" style="animation-delay:0.7999999999999999s">
+            <span class="sidebar-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+      
+    </aside>
+
+    <main class="main-content">
+      <section id="welcome" class="section hero hero-dashboard">
+        <div class="hero-bg-orb hero-orb1"></div>
+        <div class="hero-bg-orb hero-orb2"></div>
+        <div class="hero-bg-orb hero-orb3"></div>
+        <div class="hero-content">
+          <div class="hero-left">
+            <h1 class="hero-greeting">Hi, I'm <span class="hero-name">Varsha Shaji</span></h1>
+            <h2 class="hero-title">Full Stack Developer </h2>
+            <p class="hero-desc">Full Stack Developer skilled in Python, Django, Laravel, Flask, PHP, and MERN stack. Experienced in building real-world web apps with strong frontend and backend skills. Passionate about learning and problem-solving.</p>
+            <div class="hero-btns">
+              <a href="#projects" class="btn touch-anim">View My Work</a>
+              <a href="#contact" class="btn btn-outline touch-anim">Contact Me</a>
+              <a href="Varsha Shaji_MCA INT_Amal Jyothi College.pdf" target="_blank" download class="btn btn-ghost touch-anim"><span style="font-size:1.1em;vertical-align:middle;">&#8681;</span> Resume</a>
+            </div>
+            <div class="hero-icons">
+              <a href="https://github.com/varsha-shaji" title="GitHub"><svg width="24" height="24" fill="none" stroke="#3a5a7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.71.12 2.51.35 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg></a>
+              <a href="https://linkedin.com/in/varsha--shaji" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="23" height="24"stroke-width="2" stroke="currentColor" fill="none">
+                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 24h5V7H0v17zm7.5 0h5V14c0-3.03 3.5-2.79 3.5 0v10h5V13.5c0-5.53-6-5.34-7.5-2.61V13h-1V7H7.5v17z"/>
+              </svg></a>
+              <a href="#" title="Email"><svg width="24" height="24" fill="none" stroke="#3a5a7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></a>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="hero-img-glow">
+              <img src="varsha.jpg" alt="Varsha" class="hero-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" data-scroll-animate>
+        <div class="container">
+          <div class="about-header">
+            <div class="section-icon" aria-hidden="true">🧑‍💻</div>
+            <h2>About Me</h2>
+            <p class="section-subtitle">Passionate about creating exceptional digital experiences through thoughtful design and clean code.</p>
+          </div>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>I’m a passionate full-stack developer with expertise across frontend and backend technologies, from Python, Django, Laravel, Flask, and PHP to the MERN stack.</p>
+              <p>I enjoy solving real-world problems and have built projects ranging from AI-powered blogging platforms to freelance management systems.</p>
+              <p>Beyond coding, I’m always learning new tools and love collaborating on innovative projects.</p>
+            </div>
+            <div class="about-media">
+              <div class="about-image-glow">
+                <img class="about-image" src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop" alt="Developer working at a desk with monitors"/>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section alt-bg" data-scroll-animate>
+        <div class="container">
+          <div class="skill-header">
+            <div class="section-icon" aria-hidden="true">🧰</div>
+            <h2>Skills</h2>
+            <p class="section-subtitle">Tools, technologies, platforms, and soft skills I work with.</p>
+          </div>
+          <div class="skills-grid-2">
+            <div class="skill-card2">
+              <h3>Frontend</h3>
+              <ul class="skill-chiplist">
+                <li class="chip">HTML</li>
+                <li class="chip">CSS</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">React</li>
+                <li class="chip">Bootstrap</li>
+              </ul>
+            </div>
+            <div class="skill-card2">
+              <h3>Backend</h3>
+              <ul class="skill-chiplist">
+                <li class="chip">Django</li>
+                <li class="chip">Flask</li>
+                <li class="chip">Laravel</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">Express.js</li>
+                <li class="chip">PHP</li>
+              </ul>
+            </div>
+            <div class="skill-card2">
+              <h3>Databases</h3>
+              <ul class="skill-chiplist">
+                <li class="chip">MySQL</li>
+                <li class="chip">SQL</li>
+                <li class="chip">MariaDB</li>
+                <li class="chip">MongoDB</li>
+              </ul>
+            </div>
+            <div class="skill-card2">
+              <h3>Tools &amp; Platforms</h3>
+              <ul class="skill-chiplist">
+                <li class="chip">Git</li>
+                <li class="chip">VS Code</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">MS Office</li>
+              </ul>
+            </div>
+            <div class="skill-card2">
+              <h3>Programming Languages</h3>
+              <ul class="skill-chiplist">
+                <li class="chip">Python</li>
+                <li class="chip">Java</li>
+                <li class="chip">C++</li>
+                <li class="chip">C</li>
+              </ul>
+            </div>
+            <div class="skill-card2">
+              <h3>Soft Skills</h3>
+              <ul class="skill-chiplist">
+                <li class="chip">Communication</li>
+                <li class="chip">Teamwork</li>
+                <li class="chip">Adaptable Learner</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section" data-scroll-animate>
+        <div class="container">
+          <div class="edu-header">
+            <div class="section-icon" aria-hidden="true">🎓</div>
+            <h2>Education </h2>
+            <p class="section-subtitle">My academic journey and continuous learning path in computer science and engineering.</p>
+          </div>
+          <div class="edu-timeline">
+            <div class="edu-line" aria-hidden="true"></div>
+      
+            <div class="edu-year">2025</div>
+            <article class="edu-card">
+              <div class="edu-card-head">
+                <span class="edu-badge">2020 – 2025</span>
+              </div>
+              <h3>Master of Computer Applications</h3>
+              <div class="edu-meta">
+                <div class="edu-school">Amal Jyothi College of Engineering (Autonomous)</div>
+                <div class="edu-location">A P J Abdul Kalam Technological University, Kerala, India</div> 
+                <div class="edu-gpa">CGPA: 8.89</div>
+              </div>
+              <p>Focused on software engineering, web development, and programming with strong academic performance and practical projects.</p>
+            </article>
+      
+            <div class="edu-year">2020</div>
+            <article class="edu-card">
+              <div class="edu-card-head">
+                <span class="edu-badge">2018 – 2020</span>
+              </div>
+              <h3>Higher Secondary Education</h3>
+              <div class="edu-meta">
+                <div class="edu-school">Govt. HSS, Edakkunnam</div>
+                <div class="edu-location">Board of Higher Secondary Examination Kerala, India</div>
+                <div class="edu-gpa">Percentage: 84%</div>
+              </div>
+              <p>Studied Science (Biology) stream with emphasis on biology, physics, chemistry, and mathematics.</p>
+
+            </article>
+      
+            <div class="edu-year">2018</div>
+            <article class="edu-card">
+              <div class="edu-card-head">
+                <span class="edu-badge">2018</span>
+              </div>
+              <h3>SSLC</h3>
+              <div class="edu-meta">
+                <div class="edu-school">Assumption High School, Palambra</div>
+                <div class="edu-location">Board of Public Examination, Kerala, India</div>
+                <div class="edu-gpa">Percentage: 97%</div>
+              </div>
+              <p>Successfully completed SSLC under the Board of Public Examination, Kerala.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      
+
+      <section id="experience" class="section alt-bg" data-scroll-animate>
+        <div class="container">
+          <div class="exp-header">
+            <div class="section-icon" aria-hidden="true">💼</div>
+            <h2>Professional Journey</h2>
+            <p class="section-subtitle">My professional experience and the impact I've made across different organizations.</p>
+          </div>
+          <div class="exp-timeline">
+            <div class="exp-line" aria-hidden="true"></div>
+      
+            <div class="exp-year">2025</div>
+            <article class="exp-card">
+              <div class="exp-meta-row">
+                <span class="exp-badge">Intern</span>
+                <span class="exp-badge">Jul 2025 – Aug 2025</span>
+              </div>
+              <h3>MERN Stack Developer Intern</h3>
+              <div class="exp-meta">
+                <div class="exp-company">Codec Technologies</div>
+                <div class="exp-location">Remote</div>
+              </div>
+              <p>Worked on two major projects during the internship:</p>
+              <div class="exp-section">
+                <div class="exp-sec-title">Projects</div>
+                <ul class="exp-list">
+                  <li>
+                    <strong>Scibo</strong> – AI-powered blogging platform with markdown editor, AI content suggestions, and monetization options.
+                  </li>
+                  <li>
+                    <strong>InkShare</strong> – Real-time collaborative document editor with CKEditor 5, version history, real-time collaboration, secure authentication, and export to PDF/Word.
+                  </li>
+                </ul>
+              </div>
+              <div class="exp-section">
+                <div class="exp-sec-title">Technologies Used</div>
+                <ul class="exp-chiplist">
+                  <li class="chip">MongoDB</li>
+                  <li class="chip">Express.js</li>
+                  <li class="chip">React</li>
+                  <li class="chip">Node.js</li>
+                  <li class="chip">CKEditor 5</li>
+                  <li class="chip">JWT</li>
+                  <li class="chip">Multer</li>
+                </ul>
+              </div>
+            </article>
+      
+            <div class="exp-year">2024</div>
+            <article class="exp-card">
+              <div class="exp-meta-row">
+                <span class="exp-badge">Intern</span>
+                <span class="exp-badge">Dec 2024 – Jan 2025</span>
+              </div>
+              <h3>AI Intern</h3>
+              <div class="exp-meta">
+                <div class="exp-company">AICTE</div>
+                <div class="exp-location">Remote</div>
+              </div>
+              <p>Built SMS Spam Detection System using NLP & ML, achieving ~95% validation accuracy.</p>
+              <div class="exp-section">
+                <div class="exp-sec-title">Technologies Used</div>
+                <ul class="exp-chiplist">
+                  <li class="chip">Python</li>
+                  <li class="chip">Machine Learning</li>
+                  <li class="chip">Natural Language Processing</li>
+                </ul>
+              </div>
+            </article>
+      
+            <div class="exp-year">2024</div>
+            <article class="exp-card">
+              <div class="exp-meta-row">
+                <span class="exp-badge">Intern</span>
+                <span class="exp-badge">Jul 2024</span>
+              </div>
+              <h3>App Developer Intern</h3>
+              <div class="exp-meta">
+                <div class="exp-company">Nezuware</div>
+                <div class="exp-location">Remote</div>
+              </div>
+              <p>Designed Flutter UI for InnVite hotel booking app, including authentication, navigation, and dynamic listings with optimized responsiveness.</p>
+              <div class="exp-section">
+                <div class="exp-sec-title">Technologies Used</div>
+                <ul class="exp-chiplist">
+                  <li class="chip">Flutter</li>
+                  <li class="chip">Dart</li>
+                </ul>
+              </div>
+            </article>
+      
+            <div class="exp-year">2023</div>
+            <article class="exp-card">
+              <div class="exp-meta-row">
+                <span class="exp-badge">Intern</span>
+                <span class="exp-badge">Jan 2023 – Feb 2023</span>
+              </div>
+              <h3>Web Development Intern</h3>
+              <div class="exp-meta">
+                <div class="exp-company">Exposys Data Labs</div>
+                <div class="exp-location">Remote</div>
+              </div>
+              <p>Built a mass mailer system using PHP and CSV parsing with validation, reducing malformed email delivery errors by 30%.</p>
+              <div class="exp-section">
+                <div class="exp-sec-title">Technologies Used</div>
+                <ul class="exp-chiplist">
+                  <li class="chip">PHP</li>
+                  <li class="chip">HTML</li>
+                  <li class="chip">CSS</li>
+                  <li class="chip">JavaScript</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="services-header">
+            <div class="section-icon" aria-hidden="true">🛠️</div>
+            <h2>Services</h2>
+          </div>
+          <div class="services-grid smcards" data-scroll-animate>
+            <div class="service-card sm touch-anim">
+              <div class="svc-icon" aria-hidden="true">&lt;/&gt;</div>
+              <h3>Web Development</h3>
+              <p>Creating responsive and dynamic web applications using modern technologies.</p>
+            </div>
+            <div class="service-card sm touch-anim">
+              <div class="svc-icon" aria-hidden="true">&#xE0AF;</div> <!-- Example: branch/network icon, replace with SVG or Unicode as needed -->
+              <h3>Full Stack Development</h3>
+              <p>Developing both client and server software, ensuring seamless integration.</p>
+            </div>
+            <div class="service-card sm touch-anim">
+              <div class="svc-icon" aria-hidden="true">🟩</div>
+              <h3>MERN Stack Development</h3>
+              <p>Building scalable web applications using MongoDB, Express.js, React, and Node.js for end-to-end JavaScript solutions.</p>
+            </div>
+            <div class="service-card sm touch-anim">
+              <div class="svc-icon" aria-hidden="true">&#xE1D4;</div> <!-- Example: laptop/code window icon, replace with SVG or Unicode as needed -->
+              <h3>Django Development</h3>
+              <p>Building robust web applications using the Django framework.</p>
+            </div>
+            <div class="service-card sm touch-anim">
+              <div class="svc-icon" aria-hidden="true">&#xE325;</div> <!-- Example: mobile device icon, replace with SVG or Unicode as needed -->
+              <h3>Mobile Development</h3>
+              <p>Building cross-platform mobile applications with native performance.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt-bg">
+        <div class="container">
+          <div class="projects-header">
+            <div class="section-icon" aria-hidden="true">📦</div>
+            <h2>Featured Projects</h2>
+          </div>
+          <div class="projects-grid">
+            <div class="project-card touch-anim" data-project='{"title":"Scribo","desc":"An AI-powered blogging platform with a markdown editor, real-time AI content suggestions, and monetization features.","features":["Markdown editor with live preview","AI-powered content suggestions (Gemini API)","User subscriptions & monetization options","Responsive UI with seamless API integration"],"stack":["MySQL","Express.js","React","Node.js","Google Gemini API"],"demo":"#","github":"https://github.com/varsha-shaji/Scribo"}'>
+              <div class="thumb"><img src="scribo.png" alt="Scribo"></div>
+              <div class="body">
+                <h3>Scribo</h3>
+                <p class="desc">An AI-powered blogging platform with a markdown editor...</p>
+                <div class="chips"><span class="chip">MongoDB</span><span class="chip">Express.js</span><span class="chip">React</span><span class="chip">Node.js</span></div>
+                <div class="project-actions">
+                  <!-- <a href="#" class="btn-sm" data-action="demo">Live Demo</a> -->
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/Scribo" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card touch-anim" data-project='{"title":"InkShare ","desc":"A real-time collaborative document editor supporting rich text editing, version history, and seamless team collaboration.","features":["Rich text editor with CKEditor 5 + Markdown support","Real-time collaboration with shared access","Version history with rollback options","Secure authentication with JWT & avatars","Export documents as PDF/Word","Clean responsive UI with animated backgrounds"],"stack":["MySQL","React","Node.js","Express.js","MongoDB","CKEditor 5","JWT","Multer"],"demo":"#","github":"https://github.com/varsha-shaji/InkShare"}'>
+              <div class="thumb"><img src="inkshare.png" alt="InkShare"></div>
+              <div class="body">
+                <h3>InkShare</h3>
+                <p class="desc">A real-time collaborative document editor supporting rich text editing...</p>
+                <div class="chips"><span class="chip">MongoDB</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Express.js</span></div>
+                <div class="project-actions">
+                  <!-- <a href="#" class="btn-sm" data-action="demo">Live Demo</a> -->
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/InkShare" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card touch-anim" data-project='{"title":"FreelanceHub ","desc":"A freelance job and project management system with collaboration tools, chat, and AI-driven insights.","features":["Client proposals & real-time team collaboration","Integrated chat system","Dynamic user portfolios & event modules","Resume parsing and AI-based skill gap analysis","Course recommendations"],"stack":["Django","MariaDB","HTML","CSS","JavaScript","Bootstrap","jQuery"],"demo":"https://freelancehub.koyeb.app","github":"#"}'>
+              <div class="thumb"><img src="freelancehub.png" alt="FreelanceHub"></div>
+              <div class="body">
+                <h3>FreelanceHub</h3>
+                <p class="desc">A freelance job and project management system with collaboration tools...</p>
+                <div class="chips"><span class="chip">Django</span><span class="chip">MariaDB</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+                <div class="project-actions">
+                  <a href="https://freelancehub.koyeb.app/" class="btn-sm" data-action="demo">Live Demo</a>
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/FreelanceHub" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card touch-anim" data-project='{"title":"JingleJoy ","desc":"An online Christmas store offering a wide variety of festive products with a joyful shopping experience.","features":["Product catalog with festive UI","Add-to-cart & purchase functionality","Seamless checkout process","Holiday-themed design"],"stack":["Django","SQLite","HTML","CSS","Bootstrap"],"demo":"#","github":"https://github.com/varsha-shaji/JIngleJoy"}'>
+              <div class="thumb"><img src="jinglejoy.png" alt="JingleJoy"></div>
+              <div class="body">
+                <h3>JingleJoy</h3>
+                <p class="desc">An online Christmas store offering a wide variety of festive products...</p>
+                <div class="chips"><span class="chip">Django</span><span class="chip">SQLite</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+                <div class="project-actions">
+                  <!-- <a href="#" class="btn-sm" data-action="demo">Live Demo</a> -->
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/JIngleJoy" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card touch-anim" data-project='{"title":"Tuneify","desc":"Tuneify is a music streaming platform that allows users to discover songs, save favorites, and create personalized playlists with tailored recommendations based on genre and language preferences.","features":["User registration and login system","Browse and search for songs","Save favorite tracks","Create and manage personalized playlists","Music recommendations based on user preferences","Smooth and intuitive user interface"],"stack":["HTML","CSS","Bootstrap","jQuery","PHP","MongoDB"],"demo":"#","github":"https://github.com/varsha-shaji/Tuneify"}'>
+              <div class="thumb"><img src="tuneify.png" alt="Tuneify"></div>
+              <div class="body">
+                <h3>Tuneify</h3>
+                <p class="desc">Tuneify is a music streaming platform that allows users to discover songs...</p>
+                <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">jQuery</span></div>
+                <div class="project-actions">
+                  <!-- <a href="#" class="btn-sm" data-action="demo">Live Demo</a> -->
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/Tuneify" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card touch-anim" data-project='{"title":"Quillify","desc":"An e-commerce platform for journals and stationery products with a smooth shopping experience.","features":["Product browsing with responsive UI","Add-to-cart functionality","Secure checkout process","Clean design tailored for stationery lovers"],"stack":["Laravel","MySQL","HTML","CSS","jQuery","Bootstrap"],"demo":"#","github":"https://github.com/varsha-shaji/Quillify"}'>
+              <div class="thumb"><img src="quillify.png" alt="Quillify"></div>
+              <div class="body">
+                <h3>Quillify</h3>
+                <p class="desc">An e-commerce platform for journals and stationery products...</p>
+                <div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+                <div class="project-actions">
+                  <!-- <a href="#" class="btn-sm" data-action="demo">Live Demo</a> -->
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/Quillify" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <div class="project-card touch-anim" data-project='{"title":"BakersDelight ","desc":"An online bakery management system for ordering, managing products, and handling payments.","features":["Customer ordering & custom cake requests","Online payment integration","Admin product management","Low stock alerts"],"stack":["PHP","MySQL","HTML","CSS","JavaScript","AJAX","jQuery"],"demo":"https://bakersdelight.infinityfreeapp.com","github":"https://github.com/varsha-shaji/BakersDelight"}'>
+              <div class="thumb"><img src="bakersdelight.png" alt="BakersDelight"></div>
+              <div class="body">
+                <h3>BakersDelight</h3>
+                <p class="desc">An online bakery management system for ordering, managing products...</p>
+                <div class="chips"><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+                <div class="project-actions">
+                  <a href="https://bakersdelight.infinityfreeapp.com" class="btn-sm" data-action="demo">Live Demo</a>
+                  <a href="#" class="btn-sm" data-action="details">Details</a>
+                  <a href="https://github.com/varsha-shaji/BakersDelight" class="btn-sm" data-action="github">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      
+      <section id="achievements" class="section" data-scroll-animate>
+        <div class="container">
+          <div class="achieve-header">
+            <div class="section-icon" aria-hidden="true">🏆</div>
+            <h2>Achievements</h2>
+          </div>
+          <div class="achieve-carousel" aria-label="Achievements carousel">
+            <div class="carousel-track">
+              <div class="achievement-card">
+                <div class="achv-title">Top Performing Project for FreelanceHub – AJCE Mastermind 2025</div>
+                <div class="achv-meta">AJCE • 2025</div>
+                <p class="achv-desc">Recognized for outstanding impact and delivery on FreelanceHub project.</p>
+              </div>
+              <div class="achievement-card">
+                <div class="achv-title">Manager’s Honor &amp; Principal’s Honor</div>
+                <div class="achv-meta">Multiple Semesters</div>
+                <p class="achv-desc">Awarded consistently for academic excellence and leadership.</p>
+              </div>
+              <div class="achievement-card">
+                <div class="achv-title">Hackathon (Old-School Hackathon by Init())</div>
+                <div class="achv-meta">February 2024</div>
+                <p class="achv-desc">Participated in a fast‑paced challenge; delivered a working prototype.</p>
+              </div>
+              <div class="achievement-card">
+                <div class="achv-title">Code Girls 2021 – Industrial Exposure</div>
+                <div class="achv-meta">2021</div>
+                <p class="achv-desc">Gained hands‑on experience through an industry‑focused program.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+<!-- 
+      <section id="certifications" class="section" data-scroll-animate>
+        <div class="container">
+          <div class="achieve-header">
+            <div class="section-icon" aria-hidden="true">📜</div>
+            <h2>Certifications</h2>
+          </div>
+          <div class="achieve-carousel" aria-label="Certifications carousel">
+            <div class="carousel-track">
+              <div class="cert-card">
+                <img class="cert-img" src="https://picsum.photos/seed/c1/480/300" alt="AWS Certified Developer – Associate">
+                <div class="achv-title">AWS Certified Developer – Associate</div>
+                <div class="achv-meta">Amazon Web Services • 2024</div>
+              </div>
+              <div class="cert-card">
+                <img class="cert-img" src="https://picsum.photos/seed/c2/480/300" alt="Google UX Design Certificate">
+                <div class="achv-title">Google UX Design Certificate</div>
+                <div class="achv-meta">Google • 2023</div>
+              </div>
+              <div class="cert-card">
+                <img class="cert-img" src="https://picsum.photos/seed/c3/480/300" alt="Meta Front-End Developer">
+                <div class="achv-title">Meta Front-End Developer</div>
+                <div class="achv-meta">Meta • 2023</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <!-- Achievements and Certifications will render before Contact -->
+
+      <section id="contact" class="section" data-scroll-animate>
+        <div class="container">
+          <div class="contact-header">
+            <div class="section-icon" aria-hidden="true">💬</div>
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">I'm always interested in new opportunities and exciting projects. Let's discuss how we can work together!</p>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-left">
+              <h3>Let's start a conversation</h3>
+              <p>Whether you have a project in mind, want to collaborate, or just want to say hello, I'd love to hear from you.</p>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-badge">✉️</span>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <a href="https://mail.google.com/mail/?view=cm&to=varshamariyashaji2002@gmail.com" target="_blank" rel="noopener" style="color:#3a5a7a;text-decoration: none;">varshamariyashaji2002@gmail.com</a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-badge">📞</span>
+                  <div>
+                    <div class="contact-label">Phone</div>
+                    <a href="tel:+918078107428" style="color:#3a5a7a;text-decoration: none;">+91 8078107428</a>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-badge">📍</span>
+                  <div>
+                    <div class="contact-label">Location</div>
+                    <span>Kerala,India</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="contact-right">
+              <form id="contact-form" class="contact-card">
+                <div class="form-row">
+                  <div class="form-field">
+                    <label>First Name</label>
+                    <input type="text" name="firstName" placeholder="John" required>
+                  </div>
+                  <div class="form-field">
+                    <label>Last Name</label>
+                    <input type="text" name="lastName" placeholder="Doe" required>
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label>Email</label>
+                  <input type="email" name="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-field">
+                  <label>Subject</label>
+                  <input type="text" name="subject" placeholder="Let's work together">
+                </div>
+                <div class="form-field">
+                  <label>Message</label>
+                  <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn touch-anim contact-submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-close" aria-hidden="true">✕</span>
+    </button>
+
+    <div class="sidebar-overlay"></div>
+  </div>
+
+  <footer class="site-footer" data-scroll-animate id="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-brand">Varsha Shaji</h3>
+        <p class="footer-desc">Full Stack Developer &amp; UI/UX Designer passionate about creating beautiful, functional digital experiences.</p>
+        <p class="footer-made">Made with <span class="heart">❤</span> in San Francisco</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a class="smooth-link" href="#about">About</a></li>
+          <li><a class="smooth-link" href="#experience">Experience</a></li>
+          <li><a class="smooth-link" href="#projects">Projects</a></li>
+          <li><a class="smooth-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-title">Connect With Me</h4>
+        <div class="footer-social">
+          <a href="https://github.com/varsha-shaji" title="GitHub" aria-label="GitHub"></a>
+          <a href="https://linkedin.com/in/varsha--shaji" title="LinkedIn" aria-label="LinkedIn">in</a>
+          <a href="https://mail.google.com/mail/?view=cm&to=varshamariyashaji2002@gmail.com" target="_blank" rel="noopener" title="Email" aria-label="Email">✉</a>
+        </div>
+        <p class="footer-note">Let's build something amazing together!</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-row">
+        <span>© 2025 Varsha Shaji. All rights reserved.</span>
+        <a class="back-to-top smooth-link" href="#welcome">↑ Back to Top</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html> 
